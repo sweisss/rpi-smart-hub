@@ -1,42 +1,47 @@
 {
-	"patiolights": {
-		"name": "patio lights",
-		"controlType": "rf",
-		"channel": "1403543416435900457",
-		"validCommands": [
-			"on",
-			"off",
-			"white",
-			"red",
-			"blue",
-			"green",
-			"up",
-			"down",
-			"party",
-			"fast",
-			"slow"
-		],
-		"validCommandsDesc": "\nValid commands:\n- on\n- off\n- white\n- red\n- blue\n- green\n- up (in brightness; does not consistently work)\n- down (in brightness; does not consistently work)\n- party (send multiple times to get different patterns)\n- fast (take the party up a notch)\n- slow (take the party down a notch)"
-	},
-	"nightlight": {
-		"name": "nightlight",
-		"controlType": "rf",
-		"channel": "1442345161056063663",
-		"validCommands": [
-			"on",
-			"off"				
-		],
-		"validCommandsDesc" : "\nValid commands:\n- on\n- off"
-	},
-	"frontporch": {
-		"name": "front porch light",
-		"controlType": "wifi",
-		"channel": "1479623106711785646",
-		"validCommands": [
-			"on",
-			"off",
-			"update-token"
-		],
-		"validCommandsDesc" : "\nValid commands:\n- on\n- off\n- update-token <token>"
-	}
+  "sunsetforcast": {
+    "name": "sunset forecast",
+    "controlType": "n/a",
+    "channel": "1548520632398909530"
+  },
+  "patiolights": {
+    "name": "patio lights",
+    "controlType": "rf",
+    "channel": "1548519774340775966",
+    "validCommands": [
+      "on",
+      "off",
+      "white",
+      "red",
+      "blue",
+      "green",
+      "up",
+      "down",
+      "party",
+      "fast",
+      "slow"
+    ],
+    "validCommandsDesc": "\nValid commands:\n- on\n- off\n- white\n- red\n- blue\n- green\n- up (in brightness; does not consistently work)\n- down (in brightness; does not consistently work)\n- party (send multiple times to get different patterns)\n- fast (take the party up a notch)\n- slow (take the party down a notch)"
+  },
+  "nightlight": {
+    "name": "nightlight",
+    "controlType": "rf",
+    "channel": "1548519808885063760",
+    "validCommands": [
+      "on",
+      "off"
+    ],
+    "validCommandsDesc": "\nValid commands:\n- on\n- off"
+  },
+  "frontporch": {
+    "name": "front porch light",
+    "controlType": "wifi",
+    "channel": "1548519837826023424",
+    "validCommands": [
+      "on",
+      "off",
+      "update-token"
+    ],
+    "validCommandsDesc": "\nValid commands:\n- on\n- off\n- update-token <token>"
+  }
 }
