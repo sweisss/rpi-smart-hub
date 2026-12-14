@@ -32,7 +32,7 @@
         "id": "093349a6f7ad70a9",
         "type": "exec",
         "z": "8d56d03bea1b2724",
-        "command": "python ~/SmartHub/rf_transmit.py",
+        "command": "~/SmartHub/.venv/bin/python ~/SmartHub/rf_transmit.py",
         "addpay": "payload",
         "append": "",
         "useSpawn": "false",
@@ -40,7 +40,7 @@
         "winHide": false,
         "oldrc": false,
         "name": "",
-        "x": 360,
+        "x": 430,
         "y": 1160,
         "wires": [
             [],
@@ -489,8 +489,7 @@
         "mode": "link",
         "links": [
             "bb7749bc5da42d92",
-            "66cdfa023b6866fd",
-            "d989f10f3557d264"
+            "66cdfa023b6866fd"
         ],
         "x": 1635,
         "y": 120,
@@ -828,6 +827,7 @@
         "z": "8d56d03bea1b2724",
         "name": "",
         "filename": "/home/raspberry/SmartHub/devices.json",
+        "filenameType": "str",
         "format": "utf8",
         "chunk": false,
         "sendError": false,
@@ -880,21 +880,6 @@
         "y": 740,
         "wires": [
             []
-        ]
-    },
-    {
-        "id": "112d417202aa8366",
-        "type": "discordMessage",
-        "z": "8d56d03bea1b2724",
-        "name": "",
-        "token": "",
-        "x": 140,
-        "y": 880,
-        "wires": [
-            [
-                "04ea6bcd2e291086",
-                "791b22eb59e37506"
-            ]
         ]
     },
     {
@@ -1124,17 +1109,6 @@
         ]
     },
     {
-        "id": "f3c68b63dbb976d5",
-        "type": "discordSendMessage",
-        "z": "8d56d03bea1b2724",
-        "name": "",
-        "channel": "",
-        "token": "",
-        "x": 1780,
-        "y": 900,
-        "wires": []
-    },
-    {
         "id": "2383d74cd7958c91",
         "type": "comment",
         "z": "8d56d03bea1b2724",
@@ -1163,7 +1137,7 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 640,
+        "x": 760,
         "y": 1160,
         "wires": [
             [
@@ -1258,17 +1232,6 @@
                 "13d77f74cd8b38bd"
             ]
         ]
-    },
-    {
-        "id": "13d77f74cd8b38bd",
-        "type": "discordSendMessage",
-        "z": "8d56d03bea1b2724",
-        "name": "",
-        "channel": "",
-        "token": "",
-        "x": 1120,
-        "y": 1680,
-        "wires": []
     },
     {
         "id": "75ec9d8e93144528",
@@ -1505,6 +1468,7 @@
         "z": "8d56d03bea1b2724",
         "name": "writeToken",
         "filename": "/home/raspberry/SmartHub/token.txt",
+        "filenameType": "str",
         "appendNewline": true,
         "createDir": false,
         "overwriteFile": "true",
@@ -1537,17 +1501,6 @@
         ]
     },
     {
-        "id": "59a338972c4e1d9d",
-        "type": "discordSendMessage",
-        "z": "8d56d03bea1b2724",
-        "name": "",
-        "channel": "",
-        "token": "",
-        "x": 1080,
-        "y": 1260,
-        "wires": []
-    },
-    {
         "id": "7310f865dc282558",
         "type": "link in",
         "z": "8d56d03bea1b2724",
@@ -1573,7 +1526,7 @@
         "links": [
             "7310f865dc282558"
         ],
-        "x": 765,
+        "x": 885,
         "y": 1160,
         "wires": []
     },
@@ -1725,17 +1678,6 @@
                 "6e2be73d9802d0f7"
             ]
         ]
-    },
-    {
-        "id": "058f84c95a16c23c",
-        "type": "discordSendMessage",
-        "z": "8d56d03bea1b2724",
-        "name": "",
-        "channel": "",
-        "token": "",
-        "x": 1140,
-        "y": 40,
-        "wires": []
     },
     {
         "id": "76f9c0cad6884a57",
@@ -2104,17 +2046,6 @@
         ]
     },
     {
-        "id": "792824c95ccccfff",
-        "type": "discordSendMessage",
-        "z": "8d56d03bea1b2724",
-        "name": "",
-        "channel": "",
-        "token": "",
-        "x": 900,
-        "y": 1400,
-        "wires": []
-    },
-    {
         "id": "e103f9d7f11bafd2",
         "type": "switch",
         "z": "8d56d03bea1b2724",
@@ -2195,17 +2126,6 @@
         ]
     },
     {
-        "id": "754cfba97b1c5bf4",
-        "type": "discordSendMessage",
-        "z": "8d56d03bea1b2724",
-        "name": "",
-        "channel": "",
-        "token": "",
-        "x": 1520,
-        "y": 1520,
-        "wires": []
-    },
-    {
         "id": "9b5e5e2f330195b3",
         "type": "comment",
         "z": "8d56d03bea1b2724",
@@ -2251,6 +2171,87 @@
         ]
     },
     {
+        "id": "112d417202aa8366",
+        "type": "discordMessage",
+        "z": "8d56d03bea1b2724",
+        "name": "",
+        "token": "",
+        "x": 140,
+        "y": 880,
+        "wires": [
+            [
+                "04ea6bcd2e291086",
+                "791b22eb59e37506"
+            ]
+        ]
+    },
+    {
+        "id": "f3c68b63dbb976d5",
+        "type": "discordSendMessage",
+        "z": "8d56d03bea1b2724",
+        "name": "",
+        "channel": "",
+        "token": "",
+        "x": 1780,
+        "y": 900,
+        "wires": []
+    },
+    {
+        "id": "13d77f74cd8b38bd",
+        "type": "discordSendMessage",
+        "z": "8d56d03bea1b2724",
+        "name": "",
+        "channel": "",
+        "token": "",
+        "x": 1120,
+        "y": 1680,
+        "wires": []
+    },
+    {
+        "id": "59a338972c4e1d9d",
+        "type": "discordSendMessage",
+        "z": "8d56d03bea1b2724",
+        "name": "",
+        "channel": "",
+        "token": "",
+        "x": 1080,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "058f84c95a16c23c",
+        "type": "discordSendMessage",
+        "z": "8d56d03bea1b2724",
+        "name": "",
+        "channel": "",
+        "token": "",
+        "x": 1140,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "792824c95ccccfff",
+        "type": "discordSendMessage",
+        "z": "8d56d03bea1b2724",
+        "name": "",
+        "channel": "",
+        "token": "",
+        "x": 900,
+        "y": 1400,
+        "wires": []
+    },
+    {
+        "id": "754cfba97b1c5bf4",
+        "type": "discordSendMessage",
+        "z": "8d56d03bea1b2724",
+        "name": "",
+        "channel": "",
+        "token": "",
+        "x": 1520,
+        "y": 1520,
+        "wires": []
+    },
+    {
         "id": "8edadf0ceb978ad1",
         "type": "mqtt-broker",
         "name": "",
@@ -2262,6 +2263,7 @@
         "protocolVersion": "4",
         "keepalive": "60",
         "cleansession": true,
+        "autoUnsubscribe": true,
         "birthTopic": "",
         "birthQos": "0",
         "birthPayload": "",
@@ -2276,5 +2278,13 @@
         "willMsg": {},
         "userProps": "",
         "sessionExpiry": ""
+    },
+    {
+        "id": "f20b39c40d560338",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-contrib-discord": "5.0.0"
+        }
     }
 ]
